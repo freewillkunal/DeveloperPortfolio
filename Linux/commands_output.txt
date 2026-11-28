@@ -1,0 +1,96 @@
+=== ls -la ~ ===
+total 64
+drwxr-x---+ 25 kunalpal  staff    800 28 Nov 14:17 .
+drwxr-xr-x   5 root      admin    160 26 Nov 22:33 ..
+-r--------   1 kunalpal  staff      7 26 Nov 22:33 .CFUserTextEncoding
+drwx------@  7 kunalpal  staff    224 27 Nov 12:54 .copilot
+-rw-r--r--@  1 kunalpal  staff  10244 27 Nov 14:53 .DS_Store
+-rw-r--r--   1 kunalpal  staff     87 28 Nov 11:45 .gitconfig
+-rw-r--r--   1 kunalpal  staff     36 28 Nov 13:20 .gitignore
+-rw-------   1 kunalpal  staff     20 28 Nov 11:43 .lesshst
+drwx------+  6 kunalpal  staff    192 27 Nov 20:19 .Trash
+drwxr-xr-x@  6 kunalpal  staff    192 27 Nov 14:42 .vscode
+drwxr-xr-x@  3 kunalpal  staff     96 27 Nov 12:48 .vscode-shared
+-rw-------   1 kunalpal  staff   3075 28 Nov 14:11 .zsh_history
+drwx------  12 kunalpal  staff    384 28 Nov 14:12 .zsh_sessions
+drwx------@  4 kunalpal  staff    128 27 Nov 12:43 Applications
+drwxr-xr-x   3 kunalpal  staff     96 28 Nov 11:45 cse103_lab
+drwx------+ 13 kunalpal  staff    416 28 Nov 14:10 Desktop
+drwxr-xr-x   7 kunalpal  staff    224 28 Nov 11:47 developer-portfolio
+drwxr-xr-x   9 kunalpal  staff    288 28 Nov 14:18 DeveloperPortfolio
+drwx------+  3 kunalpal  staff     96 26 Nov 22:33 Documents
+drwx------+ 47 kunalpal  staff   1504 28 Nov 12:52 Downloads
+drwx------@ 88 kunalpal  staff   2816 27 Nov 18:13 Library
+drwx------   4 kunalpal  staff    128 27 Nov 13:19 Movies
+drwx------+  4 kunalpal  staff    128 26 Nov 23:27 Music
+drwx------+  5 kunalpal  staff    160 26 Nov 22:38 Pictures
+drwxr-xr-x+  4 kunalpal  staff    128 26 Nov 22:33 Public
+
+=== ps aux | head -10 ===
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+kunalpal          8800  54.2  5.6 1949307552 934768   ??  S    11:36AM  23:35.23 /Applications/Brave Browser.app/Contents/Frameworks/Brave Browser Framework.framework/Versions/158.1.100.59/Helpers/Brave Browser Helper (Aperitif Renderer).app/Contents/MacOS/Brave Browser Helper (Aperitif Renderer) --type=renderer --metrics-client-id=1bfbe36e-9073-406a-b4c0-ccc205687489 --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=208 --launch-time-ticks=41760032532 --shared-files --metrics-shmem-handle=1752395122,r,2335078947221099403,2268342383912503766,1572864 --field-trial-handle=1718379636,r,17170542792132408470,7006706815678297374,262144 --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11334181897315537031,2548986805556656218,4 --trace-process-track-uuid=3190709181216576086 --seatbelt-client=155
+_coreaudiod        155   8.4  0.2 435314016  38528   ??  Ss   Thu09PM  31:28.85 /usr/sbin/coreaudiod
+kunalpal          3992   3.3  2.2 487078032 375136   ??  R    Fri12PM  26:10.78 /Applications/Brave Browser.app/Contents/MacOS/Brave Browser
+_windowserver      141   3.0  0.7 436514272 124304   ??  Ss   Thu09PM 119:30.48 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+kunalpal          8647   2.1  3.1 1949575952 513088   ??  S    10:13AM   6:52.83 /Applications/Brave Browser.app/Contents/Frameworks/Brave Browser Framework.framework/Versions/158.1.100.59/Helpers/Brave Browser Helper (Aperitif Renderer).app/Contents/MacOS/Brave Browser Helper (Aperitif Renderer) --type=renderer --metrics-client-id=1bfbe36e-9073-406a-b4c0-ccc205687489 --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=195 --launch-time-ticks=38808741132 --shared-files --metrics-shmem-handle=1752395122,r,11051881886350152571,300759331628443695,1572864 --field-trial-handle=1718379636,r,17170542792132408470,7006706815678297374,262144 --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11334181897315537031,2548986805556656218,4 --trace-process-track-uuid=3190709169035032049 --seatbelt-client=178
+kunalpal          4000   1.5  0.7 486691600 112480   ??  S    Fri12PM  20:58.91 /Applications/Brave Browser.app/Contents/Frameworks/Brave Browser Framework.framework/Versions/158.1.100.59/Helpers/Brave Browser Helper (Aperitif).app/Contents/MacOS/Brave Browser Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --start-stack-profiler --gpu-preferences=WAAAAAAAAACgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,15185421858206744170,8299222600806175008,262144 --field-trial-handle=1718379636,r,17170542792132408470,7006706815678297374,262144 --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11334181897315537031,2548986805556656218,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=25
+kunalpal          7924   1.1  2.2 436690496 361360   ??  S     8:34PM   9:49.97 /Applications/WhatsApp.app/Contents/MacOS/WhatsApp
+kunalpal          8662   1.0  0.5 486258000  89536   ??  S    10:14AM   2:00.59 /Applications/Brave Browser.app/Contents/Frameworks/Brave Browser Framework.framework/Versions/158.1.100.59/Helpers/Brave Browser Helper (Aperitif).app/Contents/MacOS/Brave Browser Helper (Aperitif) --type=utility --utility-sub-type=media.mojom.CdmServiceBroker --lang=en-GB --service-sandbox-type=cdm --metrics-client-id=1bfbe36e-9073-406a-b4c0-ccc205687489 --shared-files --metrics-shmem-handle=1752395122,r,8788219539532648529,4101865281354513186,524288 --field-trial-handle=1718379636,r,17170542792132408470,7006706815678297374,262144 --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11334181897315537031,2548986805556656218,4 --trace-process-track-uuid=3190709173720241294 --seatbelt-client=190
+kunalpal          1798   0.9  0.5 440528176  88480   ??  S    Thu10PM   5:42.17 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+
+=== df -h ===
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    15Gi   363Gi     5%    459k  3.8G    0%   /
+devfs            214Ki   214Ki     0Bi   100%     740     0  100%   /dev
+/dev/disk3s6     460Gi   3.0Gi   363Gi     1%       3  3.8G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi    14Gi   363Gi     4%     507  3.8G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   1.0Gi   363Gi     1%     492  3.8G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      49  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.7Mi   528Mi     2%     868  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    60Gi   363Gi    15%    701k  3.8G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk5s1     1.1Gi   922Mi   233Mi    80%    2.0k  2.4M    0%   /Volumes/Brave Browser
+/dev/disk2s1     5.0Gi   1.5Gi   3.5Gi    30%      50   37M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk6s1     520Mi   517Mi   3.1Mi   100%     571  4.3G    0%   /Volumes/Discord
+/dev/disk7s1     1.1Gi   1.0Gi    80Mi    93%    4.5k  4.3G    0%   /Volumes/VS Code
+/dev/disk8s1     107Mi    91Mi    17Mi    85%      73  4.3G    0%   /Volumes/Vorssaint
+/dev/disk9s1      22Mi   7.5Mi    14Mi    35%     123  4.3G    0%   /Volumes/Steam
+/dev/disk10s1     51Mi    26Mi    25Mi    51%      69  4.3G    0%   /Volumes/RobloxPlayerInstaller
+/dev/disk3s1     460Gi    15Gi   363Gi     5%    459k  3.8G    0%   /System/Volumes/Update/mnt1
+
+=== Memory Usage (vm_stat) ===
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    11280.
+Pages active:                                 311295.
+Pages inactive:                               303349.
+Pages speculative:                              6972.
+Pages throttled:                                   0.
+Pages wired down:                             164438.
+Pages purgeable:                               14886.
+"Translation faults":                      131768258.
+Pages copy-on-write:                         1904306.
+Pages zero filled:                         191632583.
+Pages reactivated:                          12393458.
+Pages purged:                                2808369.
+File-backed pages:                            223087.
+Anonymous pages:                              398529.
+Pages stored in compressor:                   653100.
+Pages occupied by compressor:                 209660.
+Decompressions:                              8892147.
+Compressions:                               12573869.
+Pageins:                                     8655182.
+Pageouts:                                     124113.
+Swapins:                                       30568.
+Swapouts:                                     128460.
+Pages tagged:                                 161547.
+Pages tagged resident:                         87153.
+Pages tagged compressed:                       74394.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 4672.
+Pages tag-storage free:                          163.
+Pages tag-storage non-tag pageable:            27853.
+Pages tag-storage non-tag wired:                  80.
+Bytes of compressed tags:                   10466624.
+Tagged compressions:                          934449.
+Tagged decompressions:                        760123.

@@ -1,0 +1,20 @@
+==========================================
+Student: Kunal Pal | Roll No: 2601201042
+Date: Sat Nov 28 14:27:28 IST 2026
+==========================================
+
+--- CPU Model & Cores ---
+Model: Apple M5
+Cores: 10
+
+--- Memory Usage ---
+Total Memory: 16.00 GB
+Active Pages: 263654.
+
+--- Top 3 Processes by CPU Usage ---
+/System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService (CPU: 34.1%)
+/Applications/Brave (CPU: 22.3%)
+/System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter (CPU: 16.5%)
+
+==========================================
+Report generated successfully.
